@@ -25,4 +25,12 @@
     <Folder Include="Controllers\" />
   </ItemGroup>
 
+	<PropertyGroup>
+		<ClientDir>$(MSBuildProjectDirectory)\..\SchoolPortal.Client</ClientDir>
+	</PropertyGroup>
+	<Target Name="BuildReactClient" BeforeTargets="Build">
+		<Warning Condition="!Exists('$(ClientDir)\node_modules')" Text="React frontend NOT built: run 'npm install' in SchoolPortal.Client once." />
+		<Exec Condition="Exists('$(ClientDir)\node_modules')" Command="npm run build" WorkingDirectory="$(ClientDir)" />
+	</Target>
+
 </Project>

@@ -26,6 +26,8 @@ public class Course
     [Range(1, 10)]                          // validation rule; the DB CHECK constraint is added with Fluent API
     public int Credits { get; set; }
 
+  
+
     // ----- relationship -----
     public int CreatedByUserId { get; set; }            // foreign key column
 
