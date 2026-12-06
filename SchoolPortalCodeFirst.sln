@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.Api", "SchoolP
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.Api.Tests", "SchoolPortal.Api.Tests\SchoolPortal.Api.Tests.csproj", "{BD362F0A-526E-4DFE-9915-20A28BABFD1B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolPortal.Selenium.Tests", "SchoolPortal.Selenium.Tests\SchoolPortal.Selenium.Tests.csproj", "{5515D3BF-74AF-4EA3-AF97-A1C2702053C8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{BD362F0A-526E-4DFE-9915-20A28BABFD1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BD362F0A-526E-4DFE-9915-20A28BABFD1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BD362F0A-526E-4DFE-9915-20A28BABFD1B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5515D3BF-74AF-4EA3-AF97-A1C2702053C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5515D3BF-74AF-4EA3-AF97-A1C2702053C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5515D3BF-74AF-4EA3-AF97-A1C2702053C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5515D3BF-74AF-4EA3-AF97-A1C2702053C8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
